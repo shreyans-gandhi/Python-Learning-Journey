@@ -1,0 +1,6 @@
+print("My name is Shreyans Gandhi")
+print("I am a BTech student")
+print ("I am learning Python")
+print('I have started my Python learning course from today(3.8.26)')
+print("I am also doing my intership at Schneider Electric")
+print("I promise that I will become a good Python Developer")
